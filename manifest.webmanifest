@@ -1,7 +1,7 @@
 {
  "name": "ASEEL",
  "short_name": "ASEEL",
- "start_url": "./",
+ "start_url": "admin.html",
  "scope": "./",
  "display": "standalone",
  "background_color": "#2F3A2C",
