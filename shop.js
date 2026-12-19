@@ -110,8 +110,8 @@ var PAL = [
 ];
 function hash(s) { var h = 2166136261; s = String(s); for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return Math.abs(h); }
 var uid = 0;
-function rugSVG(p, v) {
-  var name = (p && p.name) || 'rug', h = hash(name), pal = PAL[h % PAL.length];
+function rugSVG(p, v, pi) {
+  var name = (p && p.name) || 'rug', h = hash(name), pal = PAL[pi != null ? pi : h % PAL.length];
   var w = (v && v.w) || 160, l = (v && v.l) || 230, W = 100, H = Math.round(100 * l / w);
   if (H < 60) H = 60; if (H > 220) H = 220;
   var bg = pal[0], fg = pal[1], ac = pal[2], soft = pal[3], id = 'r' + (++uid), n = name.toLowerCase();
@@ -186,7 +186,7 @@ V.home = function () {
   return '<section class="hero"><div class="pat"></div><div class="wrap">' +
     '<div class="fade"><p class="eyebrow">' + t('hero.eyebrow') + '</p><h1 class="serif">' + t('hero.title') + '</h1><p class="lead">' + t('hero.lead') + '</p>' +
     '<div class="cta"><a class="btn gold" href="#/collection">' + t('hero.shop') + '</a><a class="btn light" href="#/custom">' + t('hero.custom') + '</a></div></div>' +
-    '<div class="hero-art">' + (a ? rugSVG(a, a.variants[0]) : rugSVG({ name: 'Lotus' })) + (b ? rugSVG(b, b.variants[0]).replace('class="rugwrap"', 'class="rugwrap b"') : '') + '</div>' +
+    '<div class="hero-art">' + (a ? rugSVG(a, a.variants[0], 0) : rugSVG({ name: 'Lotus' }, null, 0)) + (b ? rugSVG(b, b.variants[0], 3).replace('class="rugwrap"', 'class="rugwrap b"') : '') + '</div>' +
     '</div></section>' +
     '<section class="strip"><div class="wrap"><div>' + t('strip.1') + '</div><div>' + t('strip.2') + '</div><div>' + t('strip.3') + '</div><div>' + t('strip.4') + '</div></div></section>' +
     '<section class="sec"><div class="wrap"><div class="head"><div><p class="eyebrow">' + t('home.collsub') + '</p><h2>' + t('home.coll') + '</h2></div><a class="btn ghost" href="#/collection">' + t('home.all') + '</a></div>' +
@@ -371,7 +371,13 @@ document.addEventListener('click', function (e) {
   if (el.id === 'lang') { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem(LANG_KEY, lang); } catch (x) {} paintStatic(); route(); return; }
   if (el.id === 'burger') { var o = !$('nav').classList.contains('open'); $('nav').classList.toggle('open', o); el.setAttribute('aria-expanded', String(o)); return; }
   if (el.hasAttribute('data-kind')) { kindF = el.getAttribute('data-kind'); route(); return; }
-  if (el.classList.contains('size')) { V.product.sel = el.getAttribute('data-sku'); var y = window.scrollY; route(); window.scrollTo(0, y); return; }
+  if (el.classList.contains('size')) {
+    var sk = el.getAttribute('data-sku'), fv = findV(sk); V.product.sel = sk; if (!fv) return;
+    document.querySelectorAll('.size').forEach(function (b) { b.classList.toggle('on', b === el); });
+    $('price').textContent = money(fv.v.price); $('add').setAttribute('data-sku', sk);
+    var g = document.querySelector('.pd .gal'); if (g && !fv.p.photo) g.innerHTML = rugSVG(fv.p, fv.v);
+    return;
+  }
   if (el.hasAttribute('data-q')) { var q = $('qty'); q.value = Math.max(1, Math.min(20, (parseInt(q.value, 10) || 1) + (+el.getAttribute('data-q')))); return; }
   if (el.id === 'add') {
     var sku = el.getAttribute('data-sku'), n = Math.max(1, Math.min(20, parseInt($('qty').value, 10) || 1)), ex = bag.filter(function (b) { return b.sku === sku; })[0];
