@@ -282,7 +282,7 @@ function sideBadges(){var o={};if(!D)return o;try{var C=D.calc;
   var low=C.materials.filter(function(m){return m.low&&m.inQty>0}).length;if(low)o.stock=low;
   var vd=(D.voided||[]).length;if(vd)o.activity=vd;}catch(e){}return o}
 function sideRender(){var s=$('side');if(!s)return;var bd=sideBadges();
-  s.innerHTML='<a class="sb" href="./"><span>ASEEL<small>STUDIO</small></span></a>'+SIDE.map(function(g){return (g[0]?'<h4>'+g[0]+'</h4>':'')+g[2].map(function(t){return '<a class="si'+(TAB===t[0]?' on':'')+'" onclick="document.body.classList.remove(\'sopen\');go(\''+t[0]+'\')"><span>'+esc(t[1])+'</span>'+(bd[t[0]]?'<i>'+bd[t[0]]+'</i>':'')+'</a>'}).join('')}).join('')+'<div class="home"><a class="si" href="./"><span>← Launcher</span></a></div>'}
+  s.innerHTML='<a class="sb" href="admin.html"><span>ASEEL<small>STUDIO</small></span></a>'+SIDE.map(function(g){return (g[0]?'<h4>'+g[0]+'</h4>':'')+g[2].map(function(t){return '<a class="si'+(TAB===t[0]?' on':'')+'" onclick="document.body.classList.remove(\'sopen\');go(\''+t[0]+'\')"><span>'+esc(t[1])+'</span>'+(bd[t[0]]?'<i>'+bd[t[0]]+'</i>':'')+'</a>'}).join('')}).join('')+'<div class="home"><a class="si" href="admin.html"><span>← Launcher</span></a></div>'}
 var oNav=nav;window.nav=function(){oNav();sideRender()};
 window.setData=(function(o){return function(s){o(s);sideRender()}})(setData);
 /* ---------- start ---------- */
