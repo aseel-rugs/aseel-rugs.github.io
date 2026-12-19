@@ -229,7 +229,7 @@ html[lang=ar] .foot h4{letter-spacing:0;font-size:14px}
   .hero-art{order:-1;margin:0 auto 10px;width:70%}
   .pd,.cart{grid-template-columns:1fr;gap:32px}
   .sum{position:static}
-  .pd .gal{position:relative}
+  .pd .gal{position:relative;top:0}
   .feature{grid-template-columns:1fr}
   .feature .tx{padding:48px 26px}
   .feature .vis{min-height:320px}
@@ -241,6 +241,7 @@ html[lang=ar] .foot h4{letter-spacing:0;font-size:14px}
   .nav.open{transform:none}
   .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
   .burger{display:block}
+  .tools{margin-inline-start:auto}
   .burger[aria-expanded=true] span:first-child{transform:translateY(3px) rotate(45deg)}
   .burger[aria-expanded=true] span:last-child{transform:translateY(-3px) rotate(-45deg)}
   .bar{height:64px;gap:12px}
