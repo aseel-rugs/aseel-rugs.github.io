@@ -10,7 +10,7 @@ var CAT_KEY = 'aseel_shop_cat_v1', BAG_KEY = 'aseel_shop_bag_v1', LANG_KEY = 'as
 var T = {
 en: {
  'nav.collection':'Collection','nav.custom':'Custom rugs','nav.about':'About','nav.contact':'Contact','nav.basket':'Basket','nav.care':'Rug care',
- 'foot.tag':'Hand-tufted rugs, made to last.','foot.shop':'Shop','foot.help':'Help','foot.egp':'Prices in Egyptian pounds (EGP)','foot.reach':'Get in touch',
+ 'foot.tag':'Hand-tufted rugs, made to last.','foot.shop':'Shop','foot.help':'Help','foot.egp':'Prices in EGP, excluding 14% VAT','foot.reach':'Get in touch',
  'hero.eyebrow':'Hand-tufted rugs','hero.title':'Rooted in craft.<br>Made for the way you live.','hero.lead':'Original designs drawn from the land, the river and the old crafts — tufted by hand and finished piece by piece.',
  'hero.shop':'Shop the collection','hero.custom':'Make it your size',
  'strip.1':'Hand-tufted','strip.2':'Original designs','strip.3':'Custom sizes','strip.4':'Delivered to your door',
@@ -34,11 +34,11 @@ en: {
  'ab.2':'Every piece is hand-tufted by skilled weavers and finished by hand. We work in small batches, so each rug gets the time it needs.','ab.3t':'Made to order','ab.3':'Because we make to order, most designs can be made in the size you need. If you have your own idea, we can help you turn it into a rug.',
  'care.e':'Help','care.t':'Rug care','care.1t':'Everyday','care.1':'Vacuum once or twice a week on a low setting without the beater bar. Shake out small rugs outdoors.','care.2t':'Spills','care.2':'Act fast: blot (don’t rub) with a clean white cloth, working from the edge inwards. Use cold water and a little mild soap if needed, then blot dry.','care.3t':'Shedding','care.3':'New tufted rugs shed loose fibres for the first weeks. This is normal and settles with regular vacuuming. Trim any loose tufts with scissors — never pull them.','care.4t':'Long life','care.4':'Rotate your rug every few months for even wear, use a rug pad underneath, and keep it out of strong direct sun. For deep cleaning, use a professional rug cleaner.',
  'ct.e':'Contact','ct.t':'Get in touch','ct.l':'Questions about a design, a size or an order? We’re happy to help.','ct.wa':'WhatsApp','ct.ig':'Instagram','ct.mail':'Email','ct.ph':'Phone','ct.form':'Or send us a message','ct.send':'Send message','ct.none':'Send us a message below and we’ll get back to you.',
- 'kind.Carpet':'Rugs','kind.Kilim':'Kilims','kind.Set':'Sets','nf':'This page doesn’t exist.'
+ 'kind.Carpet':'Rugs','kind.Kilim':'Kilims','kind.Set':'Sets','vat.note':'Prices exclude 14% VAT','bag.vat':'VAT (14%)','nf':'This page doesn’t exist.'
 },
 ar: {
  'nav.collection':'التشكيلة','nav.custom':'سجاد حسب الطلب','nav.about':'عن أصيل','nav.contact':'تواصل معنا','nav.basket':'السلة','nav.care':'العناية بالسجاد',
- 'foot.tag':'سجاد مصنوع يدويًا، ليدوم طويلًا.','foot.shop':'تسوّق','foot.help':'مساعدة','foot.egp':'الأسعار بالجنيه المصري','foot.reach':'تواصل معنا',
+ 'foot.tag':'سجاد مصنوع يدويًا، ليدوم طويلًا.','foot.shop':'تسوّق','foot.help':'مساعدة','foot.egp':'الأسعار بالجنيه المصري ولا تشمل ضريبة القيمة المضافة ١٤٪','foot.reach':'تواصل معنا',
  'hero.eyebrow':'سجاد يدوي الصنع','hero.title':'أصالة الحِرفة.<br>لبيتك وطريقة حياتك.','hero.lead':'تصميمات أصلية مستوحاة من الأرض والنهر والحِرف القديمة — منسوجة يدويًا ومشطّبة قطعةً قطعة.',
  'hero.shop':'تسوّق التشكيلة','hero.custom':'اطلبها بمقاسك',
  'strip.1':'صناعة يدوية','strip.2':'تصميمات أصلية','strip.3':'مقاسات حسب الطلب','strip.4':'توصيل حتى باب البيت',
@@ -62,7 +62,7 @@ ar: {
  'ab.2':'كل قطعة تُنسج يدويًا على أيدي حِرفيين مهرة وتُشطّب باليد. نعمل بدفعات صغيرة لتأخذ كل سجادة الوقت الذي تستحقه.','ab.3t':'حسب الطلب','ab.3':'لأننا نصنع حسب الطلب، يمكن تنفيذ معظم التصميمات بالمقاس الذي تحتاجه. وإن كانت لديك فكرتك الخاصة، نساعدك في تحويلها إلى سجادة.',
  'care.e':'مساعدة','care.t':'العناية بالسجاد','care.1t':'يوميًا','care.1':'نظّفها بالمكنسة مرة أو مرتين أسبوعيًا على قوة منخفضة بدون الفرشاة الدوّارة. انفض السجاد الصغير في الهواء الطلق.','care.2t':'الانسكابات','care.2':'تصرّف بسرعة: جفّف (ولا تفرك) بقطعة قماش بيضاء نظيفة من الأطراف إلى الداخل. استخدم ماءً باردًا وقليلًا من صابون خفيف عند الحاجة، ثم جفّف.','care.3t':'تساقط الوبر','care.3':'يتساقط بعض الوبر من السجاد الجديد في الأسابيع الأولى، وهذا طبيعي ويقل مع التنظيف المنتظم. قصّ أي خيط بارز بالمقص — ولا تسحبه أبدًا.','care.4t':'عمر أطول','care.4':'غيّر اتجاه السجادة كل بضعة أشهر ليتوزع الاستخدام، واستخدم طبقة مانعة للانزلاق تحتها، وأبعدها عن الشمس المباشرة القوية. للتنظيف العميق استعن بمتخصص.',
  'ct.e':'تواصل معنا','ct.t':'تواصل معنا','ct.l':'لديك سؤال عن تصميم أو مقاس أو طلب؟ يسعدنا مساعدتك.','ct.wa':'واتساب','ct.ig':'إنستجرام','ct.mail':'البريد الإلكتروني','ct.ph':'الهاتف','ct.form':'أو أرسل لنا رسالة','ct.send':'إرسال الرسالة','ct.none':'أرسل لنا رسالة وسنعود إليك.',
- 'kind.Carpet':'سجاد','kind.Kilim':'كليم','kind.Set':'أطقم','nf':'هذه الصفحة غير موجودة.'
+ 'kind.Carpet':'سجاد','kind.Kilim':'كليم','kind.Set':'أطقم','vat.note':'الأسعار لا تشمل ضريبة القيمة المضافة ١٤٪','bag.vat':'ضريبة القيمة المضافة (١٤٪)','nf':'هذه الصفحة غير موجودة.'
 }};
 
 /* ---------- state ---------- */
@@ -216,7 +216,7 @@ V.product = function (id) {
     '<div class="pd"><div>' + visual(p, v, 'gal', 1400) + '</div><div class="fade">' +
     (p.collection ? '<p class="eyebrow">' + esc(lang === 'ar' ? (colAr(p.collection) || p.collection) : p.collection) + '</p>' : '') +
     '<h1>' + esc(pname(p)) + '</h1>' + (alt ? '<div class="alt">' + esc(alt) + '</div>' : '') +
-    '<div class="price" id="price">' + money(v.price) + '</div><div class="note">' + esc((CAT && CAT.priceNote) || '') + '</div>' +
+    '<div class="price" id="price">' + money(v.price) + '</div><div class="note">' + t('vat.note') + '</div>' +
     (desc ? '<p class="muted" style="margin-top:18px">' + esc(desc) + '</p>' : '') +
     '<div class="opt">' + t('size') + '</div><div class="sizes">' + p.variants.map(function (x) {
       return '<button class="size' + (x.sku === sel ? ' on' : '') + '" data-sku="' + esc(x.sku) + '"><b>' + esc(sizeTxt(x)) + '</b><span>' + money(x.price) + '</span></button>'; }).join('') + '</div>' +
@@ -243,7 +243,7 @@ V.basket = function () {
   return '<div class="wrap"><div class="pagehead"><h1>' + t('bag.t') + '</h1></div><div class="cart"><div>' + rows +
     '<p style="margin-top:24px"><a class="link" href="#/collection">' + t('bag.cont') + '</a></p></div>' +
     '<aside class="sum"><div class="row"><span>' + t('bag.sub') + '</span><span>' + money(sub) + '</span></div><div class="row muted"><span>' + t('bag.del') + '</span><span>' + t('bag.delv') + '</span></div>' +
-    '<div class="row tot"><span>' + t('bag.total') + '</span><span>' + money(sub) + '</span></div>' + (CAT && CAT.priceNote ? '<p class="muted" style="font-size:13px">' + esc(CAT.priceNote) + '</p>' : '') +
+    '<div class="row"><span>' + t('bag.vat') + '</span><span>' + money(sub * 0.14) + '</span></div><div class="row tot"><span>' + t('bag.total') + '</span><span>' + money(sub * 1.14) + '</span></div>' +
     '<a class="btn wide" style="margin-top:18px" href="#/checkout">' + t('bag.checkout') + '</a></aside></div></div>';
 };
 function clean() { if (!CAT) return; var b = bag.filter(function (it) { return findV(it.sku); }); if (b.length !== bag.length) { bag = b; save(BAG_KEY, bag); paintBag(); } }
@@ -268,7 +268,7 @@ V.checkout = function () {
     ['cod', 'insta', 'bank'].map(function (k, i) { return '<label class="radio"><input type="radio" name="pay" value="' + k + '"' + (i ? '' : ' checked') + '><span>' + t('pay.' + k) + '<small>' + t('pay.' + k + '.s') + '</small></span></label>'; }).join('') + '</div></div>' +
     fld('message', t('co.note'), 'textarea', 'maxlength="1500"', true) + honeypot() +
     '<div class="full"><div class="err" id="err"></div><button class="btn wide" id="send" type="submit">' + t('co.place') + '</button></div></div></form>' +
-    '<aside class="sum"><h3 style="margin-bottom:14px">' + t('co.summary') + '</h3>' + list + '<div class="row muted"><span>' + t('bag.del') + '</span><span>' + t('bag.delv') + '</span></div><div class="row tot"><span>' + t('bag.total') + '</span><span>' + money(sub) + '</span></div></aside></div></div>';
+    '<aside class="sum"><h3 style="margin-bottom:14px">' + t('co.summary') + '</h3>' + list + '<div class="row muted"><span>' + t('bag.del') + '</span><span>' + t('bag.delv') + '</span></div><div class="row"><span>' + t('bag.vat') + '</span><span>' + money(sub * 0.14) + '</span></div><div class="row tot"><span>' + t('bag.total') + '</span><span>' + money(sub * 1.14) + '</span></div></aside></div></div>';
 };
 V.custom = function (pid) {
   var p = pid && findP(pid);
